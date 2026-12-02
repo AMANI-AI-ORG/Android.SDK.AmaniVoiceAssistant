@@ -1,3 +1,5 @@
+# The POM must not be named pom.xml: Maven would read it as this folder's project and fail on
+# <packaging>aar</packaging>. install-file publishes it as the artifact's POM (license included).
 install:
   -  FILE="-Dfile=voice_assistant-release.aar"
-  -  mvn install:install-file $FILE -DpomFile=pom.xml -DgroupId=com.github.AMANI-AI-ORG -DartifactId=Android.SDK.AmaniVoiceAssistant -Dversion=1.1.1 -Dpackaging=aar
+  -  mvn install:install-file $FILE -DpomFile=Android.SDK.AmaniVoiceAssistant.pom -DgroupId=com.github.AMANI-AI-ORG -DartifactId=Android.SDK.AmaniVoiceAssistant -Dversion=1.1.2 -Dpackaging=aar
